@@ -54,51 +54,12 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
         return;
       }
 
-      // 1. Opening entrance choreography
-      const introTl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-      introTl
-        .fromTo(
-          '[data-hero-char]',
-          { yPercent: 118, rotateZ: 2.2 },
-          { yPercent: 0, rotateZ: 0, duration: 1.0, stagger: 0.032 },
-          0.05
-        )
-        .fromTo(
-          '[data-hero-dot]',
-          { scale: 0, yPercent: 35 },
-          { scale: 1, yPercent: 0, duration: 0.75, ease: 'back.out(2.2)' },
-          0.42
-        )
-        .fromTo(
-          '[data-hero-rule]',
-          { scaleX: 0 },
-          { scaleX: 1, duration: 0.85, ease: 'power3.inOut' },
-          0.34
-        )
-        .fromTo(
-          '[data-hero-sub]',
-          { opacity: 0, y: 14 },
-          { opacity: 1, y: 0, duration: 0.75, stagger: 0.08 },
-          0.46
-        )
-        .fromTo(
-          '[data-hero-cta]',
-          { opacity: 0, y: 12 },
-          { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' },
-          0.62
-        )
-        .fromTo(
-          '[data-hero-bench]',
-          { opacity: 0, y: 16 },
-          { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out' },
-          0.7
-        )
-        .fromTo(
-          '[data-hero-cue]',
-          { opacity: 0, y: 10 },
-          { opacity: 1, y: 0, duration: 0.6 },
-          0.84
-        );
+      // 1. Subtle non-hiding entrance accent (zero blank flash after SSR paint)
+      gsap.fromTo(
+        '[data-hero-rule]',
+        { scaleX: 0.35 },
+        { scaleX: 1, duration: 0.75, ease: 'power3.out' }
+      );
 
       gsap.fromTo(
         '[data-hero-cue-line]',
@@ -109,7 +70,7 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
           repeat: -1,
           yoyo: true,
           ease: 'power2.inOut',
-          delay: 1.0,
+          delay: 0.6,
         }
       );
 
