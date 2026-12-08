@@ -196,7 +196,7 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
       {/* Pinned 100dvh Overlay for Intro + Interactive GlyphRing */}
       <div
         className={`absolute inset-x-0 top-0 h-[100dvh] w-full overflow-hidden swb-grid-bg ${
-          phase === 'next' ? 'pointer-events-none z-10' : 'z-20'
+          phase === 'next' ? 'pointer-events-none z-10 bg-transparent' : 'z-20 bg-[#FAF8F5]'
         }`}
       >
         {/* Background -> Full-Focus -> Deep Center-Zoom GlyphRing */}
