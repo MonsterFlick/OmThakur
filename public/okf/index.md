@@ -1,10 +1,10 @@
 ---
 type: Person
 title: Om Thakur — Backend & Distributed Systems Engineer
-description: Open Knowledge Format (OKF v0.1) bundle for Om Thakur, Software Engineer at Krishora Technologies and Backend & Distributed Systems Engineer in Mumbai, India.
+description: Open Knowledge Format (OKF v0.1) bundle for Om Thakur, Software Engineer at Krishora Technologies, Founder at SoWeBuild (sowebuild.in), and Backend & Distributed Systems Engineer in Mumbai, India.
 resource: https://omthakur.in/
-tags: [backend-engineer, distributed-systems, typescript, python, postgresql, qdrant, websockets, message-queues, deno, edge-runtime]
-timestamp: 2026-10-29T18:00:00+05:30
+tags: [backend-engineer, distributed-systems, sowebuild, typescript, python, postgresql, qdrant, websockets, message-queues, deno, edge-runtime]
+timestamp: 2026-12-08T10:00:00+05:30
 ---
 
 # Om Thakur — Open Knowledge Format (OKF v0.1) Index

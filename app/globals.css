@@ -1,17 +1,10 @@
 @import "tailwindcss";
+@import "../brand/brand.tokens.css";
 
 @layer base {
   :root {
-    --cream: #FAF6F1;
-    --ivory: #F3ECE4;
-    --parchment: #EDE4D9;
-    --charcoal: #2C2825;
-    --terracotta: #C4604A;
-    --olive: #566449;
-    --burgundy: #632F2F;
     color-scheme: light;
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: 88px;
   }
 
   * {
@@ -21,39 +14,39 @@
   }
 
   html {
-    scroll-behavior: smooth;
+    background-color: var(--swb-alabaster);
+    color: var(--swb-ink);
   }
 
   body {
     margin: 0;
-    background-color: var(--cream);
-    color: var(--charcoal);
+    background-color: var(--swb-alabaster);
+    color: var(--swb-ink);
     font-family: var(--font-sans), system-ui, sans-serif;
     overflow-x: hidden;
-    font-feature-settings: 'ss01', 'cv01';
+    font-feature-settings: "ss01", "cv01";
     line-height: 1.6;
   }
 
   ::selection {
-    background: rgba(196, 96, 74, 0.18);
-    color: #1A1816;
+    background: rgba(124, 58, 237, 0.18);
+    color: #140E24;
   }
 
-  /* Editorial warm scrollbar */
   ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: var(--cream);
+    background: var(--swb-alabaster);
   }
   ::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #D4C3AF, #C4AE95);
+    background: linear-gradient(180deg, #CEB5FD, #A78BFA);
     border-radius: 999px;
-    border: 2px solid var(--cream);
+    border: 2px solid var(--swb-alabaster);
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #B09A80;
+    background: #7C3AED;
   }
 
   .no-scrollbar::-webkit-scrollbar {
@@ -68,79 +61,59 @@
 @theme inline {
   --font-serif: var(--font-serif), Georgia, serif;
   --font-sans: var(--font-sans), system-ui, sans-serif;
-  --font-script: var(--font-serif), Georgia, serif;
-  --font-mono: var(--font-mono), monospace;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
 
-  --color-cream-50: #FDFCFA;
-  --color-cream-100: #FAF6F1;
-  --color-cream-200: #F3ECE4;
-  --color-cream-300: #EDE4D9;
-  --color-cream-400: #E2D5C6;
-  --color-cream-500: #D4C3AF;
-  --color-cream-600: #C4AE95;
-
-  --color-charcoal-400: #928B87;
-  --color-charcoal-500: #7A746D;
-  --color-charcoal-600: #5E5854;
-  --color-charcoal-700: #4A4541;
-  --color-charcoal-800: #383432;
-  --color-charcoal-900: #2C2825;
-  --color-charcoal-950: #1A1816;
-
-  --color-terracotta-100: #FAE8E3;
-  --color-terracotta-200: #F3CCC2;
-  --color-terracotta-300: #E8A090;
-  --color-terracotta-400: #D97B66;
-  --color-terracotta-500: #C4604A;
-  --color-terracotta-600: #A8493A;
-  --color-terracotta-700: #8B3B2F;
-
-  --color-olive-100: #E5EAE1;
-  --color-olive-500: #6B7C5E;
-  --color-olive-600: #566449;
-  --color-olive-700: #434E3A;
-
-  --color-burgundy-500: #7A3B3B;
-  --color-burgundy-600: #632F2F;
-
-  --letter-spacing-tightest: -0.04em;
-  --letter-spacing-editorial: 0.22em;
-
-  --shadow-paper: 0 1px 3px 0 rgba(44, 40, 37, 0.04), 0 1px 2px -1px rgba(44, 40, 37, 0.04);
-  --shadow-paper-hover: 0 4px 12px 0 rgba(44, 40, 37, 0.08), 0 2px 4px -2px rgba(44, 40, 37, 0.04);
-  --shadow-paper-lg: 0 10px 25px -3px rgba(44, 40, 37, 0.08), 0 4px 6px -4px rgba(44, 40, 37, 0.04);
+  --color-alabaster: #FAF8F5;
+  --color-paper: #F4F1EA;
+  --color-lilac: #F3EEFF;
+  --color-ink: #140E24;
+  --color-charcoal: #554B66;
+  --color-muted: #8A7FA0;
+  --color-hairline: #E6DDF5;
+  --color-violet-500: #8B5CF6;
+  --color-violet-600: #7C3AED;
+  --color-violet-700: #6D28D9;
+  --color-violet-950: #2E1065;
 }
 
-/* ─────────────────────────────────────────────────────────────
-   RESUME & PAGE PRINT STYLESHEET
-   Eliminates overflow clipping, preserves 2-column layout,
-   and formats cleanly for A4 / Letter printing and PDF export.
-   ───────────────────────────────────────────────────────────── */
+/* Hairline architectural grid background */
+.swb-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(109, 40, 217, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(109, 40, 217, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print stylesheet for /resume */
 @media print {
   @page {
-    margin: 10mm 12mm 10mm 12mm;
+    margin: 10mm 12mm;
     size: A4 portrait;
   }
 
   html,
   body {
     background: #ffffff !important;
-    background-color: #ffffff !important;
-    color: #1a1816 !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+    color: #140E24 !important;
     font-size: 9.2pt !important;
     line-height: 1.35 !important;
-    overflow: visible !important;
   }
 
-  /* Hide web chrome, interactive controls, and decorative layers */
-  .no-print,
-  nav:not([aria-label="Breadcrumb"]),
-  .grain-layer {
+  .no-print {
     display: none !important;
   }
 
-  /* Reset outer container and eliminate overflow clipping */
   .print-container {
     padding: 0 !important;
     margin: 0 !important;
@@ -149,82 +122,6 @@
     box-shadow: none !important;
     border: none !important;
     background: transparent !important;
-    overflow: visible !important;
     border-radius: 0 !important;
-  }
-
-  /* Ensure the printed grid keeps the side-by-side editorial proportion */
-  .print-grid {
-    display: grid !important;
-    grid-template-columns: 7.2fr 4.8fr !important;
-    gap: 14pt !important;
-    align-items: start !important;
-  }
-
-  /* Page break rules: avoid splitting entries across pages */
-  .page-break-inside-avoid {
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
-  }
-
-  h1, h2, h3, h4 {
-    break-after: avoid !important;
-    page-break-after: avoid !important;
-  }
-
-  /* Clean typography for print */
-  .print-header-name {
-    font-size: 24pt !important;
-    font-weight: 800 !important;
-    color: #1a1816 !important;
-    line-height: 1.1 !important;
-  }
-
-  .print-header-subtitle {
-    font-size: 10pt !important;
-    font-weight: 700 !important;
-    color: #9e3d2b !important;
-    margin-top: 2pt !important;
-  }
-
-  .print-contact-bar {
-    background: #fdfcfa !important;
-    border: 1pt solid #d4c3af !important;
-    padding: 7pt !important;
-    font-size: 8.5pt !important;
-    gap: 4pt !important;
-  }
-
-  .print-contact-bar a {
-    text-decoration: none !important;
-    color: #1a1816 !important;
-  }
-
-  .print-section-heading {
-    font-size: 10.5pt !important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    border-bottom: 1.5pt solid #1a1816 !important;
-    padding-bottom: 2pt !important;
-    margin-bottom: 6pt !important;
-    color: #1a1816 !important;
-    letter-spacing: 0.5pt !important;
-  }
-
-  .print-bullet-list {
-    margin-top: 3pt !important;
-    margin-bottom: 4pt !important;
-    padding-left: 12pt !important;
-  }
-
-  .print-bullet-list li {
-    margin-bottom: 2pt !important;
-    font-size: 8.8pt !important;
-    line-height: 1.35 !important;
-  }
-
-  a {
-    color: inherit !important;
-    text-decoration: none !important;
   }
 }

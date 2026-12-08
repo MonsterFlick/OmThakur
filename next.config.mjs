@@ -67,6 +67,10 @@ const nextConfig = {
             value: "application/json; charset=utf-8",
           },
           {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
+          },
+          {
             key: "Cache-Control",
             value: "public, max-age=3600, stale-while-revalidate=86400",
           },
@@ -80,6 +84,10 @@ const nextConfig = {
         source: "/llms.txt",
         headers: [
           {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
+          },
+          {
             key: "Cache-Control",
             value: "public, max-age=3600, stale-while-revalidate=86400",
           },
@@ -89,17 +97,25 @@ const nextConfig = {
         source: "/llms-full.txt",
         headers: [
           {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
+          },
+          {
             key: "Cache-Control",
             value: "public, max-age=3600, stale-while-revalidate=86400",
           },
         ],
       },
       {
-        source: "/okf/index.md",
+        source: "/okf/(.*)",
         headers: [
           {
             key: "Content-Type",
             value: "text/markdown; charset=utf-8",
+          },
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
           },
           {
             key: "Cache-Control",

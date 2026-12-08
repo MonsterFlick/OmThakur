@@ -3,14 +3,15 @@ import { ResumeView } from "@/components/resume/ResumeView";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Om Thakur Resume — Backend & Distributed Systems Engineer",
+    absolute: "Om Thakur Resume — Software Engineer & Founder @ SoWeBuild",
   },
   description:
-    "Official CV & Resume of Om Thakur: Backend Engineer in Mumbai building 15m→4s message queues, ~700ms CUDA WebSocket pipelines, and sub-10ms Edge APIs.",
+    "Official CV & Resume of Om Thakur: Software Engineer at Krishora Technologies & Founder of SoWeBuild in Mumbai. Building 15m→4s message queues, ~700ms CUDA WebSocket pipelines, and sub-10ms Edge APIs.",
   keywords: [
     "Om Thakur Resume",
     "Om Thakur CV",
-    "Backend Engineer Resume Mumbai",
+    "Software Engineer Resume Mumbai",
+    "SoWeBuild Founder",
     "Distributed Systems Engineer CV",
     "TypeScript Python Backend Developer",
     "Node.js Deno Developer",
@@ -28,9 +29,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://omthakur.in/resume",
     siteName: "Om Thakur — Backend Engineer Resume",
-    title: "Om Thakur Resume — Backend & Distributed Systems Engineer",
+    title: "Om Thakur Resume — Software Engineer & Founder @ SoWeBuild",
     description:
-      "Backend Engineer specializing in scalable message-queue systems (15m→4s sync), ~700ms Python/CUDA WebSocket pipelines, Qdrant RAG, and Deno/Supabase APIs.",
+      "Software Engineer at Krishora Technologies & Founder of SoWeBuild.in. Specializing in scalable message-queue systems (15m→4s sync), ~700ms Python/CUDA WebSocket pipelines, Qdrant RAG, and Deno/Supabase APIs.",
     images: [
       {
         url: "/og-image.png",
@@ -61,7 +62,7 @@ export default function ResumePage() {
         "url": "https://omthakur.in/resume",
         "name": "Om Thakur — Resume / Curriculum Vitae",
         "datePublished": "2025-01-01T00:00:00+05:30",
-        "dateModified": "2026-11-13T09:00:00+05:30",
+        "dateModified": "2026-12-08T10:00:00+05:30",
         "isPartOf": {
           "@id": "https://omthakur.in/#website",
         },

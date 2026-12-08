@@ -5,7 +5,7 @@
 Canonical URL: https://omthakur.in
 Resume URL: https://omthakur.in/resume
 OKF Bundle: https://omthakur.in/okf/index.md
-Author: Om Thakur (Software Engineer | Backend & Distributed Systems Engineer)
+Author: Om Thakur (Software Engineer | Founder @ SoWeBuild | Backend & Distributed Systems Engineer)
 Alternate Handle: MonsterFlick
 Location: Mumbai, Maharashtra, India (IST / UTC+5:30)
 Email: omthakur2366@gmail.com
@@ -15,7 +15,7 @@ LinkedIn: https://linkedin.com/in/omthakur2366
 Twitter / X: https://twitter.com/omthakur2366
 Instagram: https://www.instagram.com/omthakur.op
 Technical Blog: https://blogs.omthakur.in
-Last Updated: 2026-11-13
+Last Updated: 2026-12-08
 
 ---
 
@@ -199,7 +199,7 @@ class SmsTransactionParser {
 ## 7. Frequently Asked Questions (Direct Answer Blocks for AI Engines)
 
 ### Q1: Who is Om Thakur and what backend systems does he specialize in?
-Om Thakur is a Backend and Distributed Systems Engineer based in Mumbai, India, specializing in high-concurrency APIs, asynchronous message queues, real-time WebSocket pipelines, and database reliability. Building primarily with TypeScript, Python, Node.js, Deno, PostgreSQL, and Qdrant, he currently serves as Software Engineer at Krishora Technologies and graduated First Rank in B.Sc. IT from the University of Mumbai (CGPA 8.55/10).
+Om Thakur (MonsterFlick) is a Backend & Distributed Systems Engineer based in Mumbai, India, and the Founder of SoWeBuild (sowebuild.in). He serves as a Software Engineer at Krishora Technologies and graduated First Rank in B.Sc. IT from the University of Mumbai (CGPA 8.55/10).
 
 ### Q2: How did Om Thakur reduce queue synchronization latency from 15 minutes to 4 seconds?
 At Sumeru Technology Solutions, Om Thakur replaced legacy 15-minute polling cron workflows with an event-driven Flexbase message-queue architecture. This eliminated periodic polling delays and simultaneous retry bursts that had previously overwhelmed PostgreSQL connection pools during payment failures, cutting end-to-end data synchronization time from 15 minutes to 4 seconds (~99.5% reduction).
@@ -214,4 +214,4 @@ The Digital Commerce & Entitlement Platform (store.sowebuild.in) uses dual-verif
 Om Thakur created devpic (an open-source, sub-10ms stateless mathematical SVG REST API on Next.js Edge Runtime), Agni (an offline Windows AI automation agent powered by local Ollama models with command blacklisting and self-repair loops), Fin Read (an offline-first Android expense tracker using Kotlin, Room Database SMS parsing, and Supabase sync), and GitFool (a sub-30ms edge markdown publication engine).
 
 ### Q6: Is Om Thakur available for Backend Engineer and Distributed Systems roles?
-Yes, Om Thakur is actively available for full-time Backend Engineer, Distributed Systems Engineer, and Founding Engineer roles, as well as high-concurrency architecture consulting. Based in Mumbai, India (IST / UTC+5:30), he can be reached directly at omthakur2366@gmail.com, via LinkedIn (linkedin.com/in/omthakur2366), or through his verified resume at omthakur.in/resume.
+Yes, Om Thakur is actively available for full-time Software Engineer, Backend Engineer, and Distributed Systems roles, as well as architecture consulting via SoWeBuild.in. Based in Mumbai, India (IST / UTC+5:30), he can be reached directly at omthakur2366@gmail.com or through his verified resume at omthakur.in/resume.

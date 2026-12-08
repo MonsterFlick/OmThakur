@@ -574,9 +574,9 @@ export interface EngineeringFaq {
 export const ENGINEERING_FAQS: EngineeringFaq[] = [
   {
     category: 'Identity & Core Expertise',
-    question: 'Who is Om Thakur and what backend systems does he specialize in?',
+    question: 'Who is Om Thakur?',
     answer:
-      'Om Thakur is a Backend and Distributed Systems Engineer based in Mumbai, India, specializing in high-concurrency APIs, asynchronous message queues, real-time WebSocket pipelines, and database reliability. Building primarily with TypeScript, Python, Node.js, Deno, PostgreSQL, and Qdrant, he currently serves as Software Engineer at Krishora Technologies and graduated First Rank in B.Sc. IT from the University of Mumbai (CGPA 8.55/10).',
+      'Om Thakur (MonsterFlick) is a Backend & Distributed Systems Engineer based in Mumbai, India, and the Founder of SoWeBuild (sowebuild.in). He serves as a Software Engineer at Krishora Technologies, where he builds ~700 ms Python/CUDA WebSocket voice pipelines and Qdrant vector retrieval routers. He graduated First Rank in B.Sc. IT from the University of Mumbai (CGPA 8.55/10).',
   },
   {
     category: 'Queue Architecture & RCA',
@@ -604,9 +604,9 @@ export const ENGINEERING_FAQS: EngineeringFaq[] = [
   },
   {
     category: 'Hiring & Availability',
-    question: 'Is Om Thakur available for Backend Engineer and Distributed Systems roles?',
+    question: 'Is Om Thakur available for Software Engineer and Distributed Systems roles?',
     answer:
-      'Yes, Om Thakur is actively available for full-time Backend Engineer, Distributed Systems Engineer, and Founding Engineer roles, as well as high-concurrency architecture consulting. Based in Mumbai, India (IST / UTC+5:30), he can be reached directly at omthakur2366@gmail.com, via LinkedIn (linkedin.com/in/omthakur2366), or through his verified resume at omthakur.in/resume.',
+      'Yes, Om Thakur is actively available for full-time Software Engineer, Backend Engineer, and Distributed Systems roles, as well as architecture consulting and custom builds via SoWeBuild.in. Based in Mumbai, India (IST / UTC+5:30), he can be reached at omthakur2366@gmail.com or via omthakur.in/resume.',
   },
 ];
 

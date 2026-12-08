@@ -2,10 +2,10 @@
 
 > Om Thakur is a Backend and Distributed Systems Engineer based in Mumbai, India, specializing in distributed database-backed systems, low-latency WebSocket pipelines, asynchronous message queues, and high-performance APIs (TypeScript, Python, Deno, Node.js, PostgreSQL, Qdrant, Redis).
 
-Last updated: 2026-10-29
+Last updated: 2026-12-08
 
 ## Summary & Core Competencies
-- **Role**: Software Engineer at Krishora Technologies | Backend & Distributed Systems Engineer.
+- **Role**: Software Engineer at Krishora Technologies | Founder at [SoWeBuild](https://sowebuild.in) | Backend & Distributed Systems Engineer.
 - **Specialization**: Backend Engineering, Distributed Systems, Real-Time Audio & Data Streaming, Database Concurrency & Outage RCA, Offline-First Mobile Architectures, and Applied AI/RAG.
 - **Key Verified Metrics**:
   - **15 min → 4 s (~99.5% reduction)**: Replaced polling cron workflows with Flexbase asynchronous message queues at Sumeru Technology Solutions.
@@ -13,10 +13,10 @@ Last updated: 2026-10-29
   - **< 10 ms TTFB**: Built `devpic`, a stateless mathematical SVG REST API executing on Next.js Edge Runtime with zero database dependencies.
   - **First Rank (CGPA 8.55/10)**: B.Sc. in Information Technology, Sonubhau Baswant College, University of Mumbai.
 - **Location**: Mumbai / Thane, Maharashtra, India (IST · UTC+5:30).
-- **Availability**: Open to full-time Backend Engineer, Distributed Systems Engineer, Founding Engineer roles, and technical architecture consulting.
+- **Availability**: Open to full-time Software Engineer, Backend Engineer, and Distributed Systems roles, plus technical architecture consulting.
 
 ## Primary Canonical Pages & Machine-Readable Bundles
-- [Portfolio Homepage](https://omthakur.in): Interactive 3D engineering monograph, live Lanyard device telemetry, project blueprints, architecture comparison table, and engineering FAQ.
+- [Portfolio Homepage](https://omthakur.in): Interactive code-rain engineering portfolio, Founder @ SoWeBuild showcase, project blueprints, architecture benchmarks, and engineering FAQ.
 - [Resume / Curriculum Vitae](https://omthakur.in/resume): ATS-ready and print-formatted curriculum vitae with full career chronology, metrics, and credentials.
 - [Full LLM Dossier (llms-full.txt)](https://omthakur.in/llms-full.txt): Complete single-request markdown dossier containing all project blueprints, code specimens, architecture benchmark tables, and FAQs.
 - [Open Knowledge Format Bundle (okf/index.md)](https://omthakur.in/okf/index.md): Structured OKF v0.1 knowledge bundle with YAML frontmatter.
