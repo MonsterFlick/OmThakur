@@ -75,11 +75,11 @@ export function SiteFooter() {
                 </a>
               </li>
               <li className="pt-1 flex flex-wrap gap-3 font-mono text-xs text-[#554B66]">
-                <a href="/llms.txt" className="hover:text-[#7C3AED]">llms.txt</a>
-                <a href="/llms-full.txt" className="hover:text-[#7C3AED]">llms-full.txt</a>
-                <a href="/okf/index.md" className="hover:text-[#7C3AED]">okf/index.md</a>
-                <a href="/.well-known/ai-catalog.json" className="hover:text-[#7C3AED]">ai-catalog.json</a>
-                <a href="/sitemap.xml" className="hover:text-[#7C3AED]">sitemap.xml</a>
+                <a href="/llms.txt" className="py-1.5 inline-block hover:text-[#7C3AED]">llms.txt</a>
+                <a href="/llms-full.txt" className="py-1.5 inline-block hover:text-[#7C3AED]">llms-full.txt</a>
+                <a href="/okf/index.md" className="py-1.5 inline-block hover:text-[#7C3AED]">okf/index.md</a>
+                <a href="/.well-known/ai-catalog.json" className="py-1.5 inline-block hover:text-[#7C3AED]">ai-catalog.json</a>
+                <a href="/sitemap.xml" className="py-1.5 inline-block hover:text-[#7C3AED]">sitemap.xml</a>
               </li>
             </ul>
           </div>
