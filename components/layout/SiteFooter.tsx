@@ -65,6 +65,17 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
+                  href="https://sowebuild.in/founder"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="hover:text-[#7C3AED] transition-colors inline-flex items-center gap-1"
+                >
+                  <span>Founder Profile (SoWeBuild)</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              </li>
+              <li>
+                <a
                   href="https://blogs.omthakur.in"
                   target="_blank"
                   rel="noopener noreferrer"

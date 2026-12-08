@@ -129,16 +129,27 @@ export function FounderSection() {
                 “Engineered from zero to production.”
               </p>
 
-              <a
-                data-swb-copy
-                href="https://sowebuild.in"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-sans text-sm font-semibold transition-all shadow-[0_10px_32px_-4px_rgba(124,58,237,0.32)]"
-              >
-                <span>Visit SoWeBuild.in</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
+              <div data-swb-copy className="flex flex-wrap items-center gap-3">
+                <a
+                  href="https://sowebuild.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-sans text-sm font-semibold transition-all shadow-[0_10px_32px_-4px_rgba(124,58,237,0.32)]"
+                >
+                  <span>Visit SoWeBuild.in</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+
+                <a
+                  href="https://sowebuild.in/founder"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#FAF8F5] hover:bg-[#F3EEFF] border border-[#E6DDF5] text-[#140E24] font-mono text-xs font-semibold transition-colors"
+                >
+                  <span>Founder Profile</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-[#7C3AED]" />
+                </a>
+              </div>
             </div>
 
             {/* Studio Story & Pillars */}

@@ -179,6 +179,7 @@ const rootJsonLd = {
       ],
       "sameAs": [
         "https://sowebuild.in",
+        "https://sowebuild.in/founder",
         "https://github.com/MonsterFlick",
         "https://linkedin.com/in/omthakur2366",
         "https://twitter.com/omthakur2366",
