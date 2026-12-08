@@ -248,11 +248,20 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
             <h1 className="font-sans font-extrabold text-[clamp(3.2rem,8.5vw,6.4rem)] leading-[0.98] tracking-[-0.045em] text-[#140E24] select-text">
               <span className="inline-flex overflow-hidden py-1">
                 {NAME_CHARS.map((ch, idx) => (
-                  <span key={idx} data-hero-char className="inline-block will-change-transform">
+                  <span
+                    key={idx}
+                    data-hero-char
+                    style={{ animationDelay: `${idx * 32}ms` }}
+                    className="inline-block will-change-transform hero-char-anim"
+                  >
                     {ch === ' ' ? '\u00A0' : ch}
                   </span>
                 ))}
-                <span data-hero-dot className="inline-block text-[#7C3AED] will-change-transform" aria-hidden="true">
+                <span
+                  data-hero-dot
+                  className="inline-block text-[#7C3AED] will-change-transform hero-dot-anim"
+                  aria-hidden="true"
+                >
                   .
                 </span>
               </span>
