@@ -24,21 +24,42 @@ export function SmoothScrollProvider({ children }: { children: React.ReactNode }
     if (window.matchMedia(REDUCED_MOTION_QUERY).matches) return;
     if (!window.matchMedia('(pointer: fine)').matches) return;
 
-    const lenis = new Lenis(LENIS_CONFIG);
-    lenisRef.current = lenis;
+    let disposed = false;
+    let tick: ((time: number) => void) | null = null;
+    let onScroll: (() => void) | null = null;
 
-    const onScroll = () => ScrollTrigger.update();
-    lenis.on('scroll', onScroll);
+    const initLenis = () => {
+      if (disposed || lenisRef.current) return;
+      const lenis = new Lenis(LENIS_CONFIG);
+      lenisRef.current = lenis;
 
-    const tick = (time: number) => lenis.raf(time * 1000);
-    gsap.ticker.add(tick);
-    gsap.ticker.lagSmoothing(0);
+      onScroll = () => ScrollTrigger.update();
+      lenis.on('scroll', onScroll);
+
+      tick = (time: number) => lenis.raf(time * 1000);
+      gsap.ticker.add(tick);
+      gsap.ticker.lagSmoothing(0);
+    };
+
+    const events: (keyof WindowEventMap)[] = ['wheel', 'pointerdown', 'keydown', 'scroll'];
+    const handleFirstInteraction = () => {
+      initLenis();
+      events.forEach((ev) => window.removeEventListener(ev, handleFirstInteraction));
+    };
+
+    events.forEach((ev) =>
+      window.addEventListener(ev, handleFirstInteraction, { passive: true, once: true })
+    );
 
     return () => {
-      lenis.off('scroll', onScroll);
-      gsap.ticker.remove(tick);
-      lenis.destroy();
-      lenisRef.current = null;
+      disposed = true;
+      events.forEach((ev) => window.removeEventListener(ev, handleFirstInteraction));
+      if (lenisRef.current) {
+        if (onScroll) lenisRef.current.off('scroll', onScroll);
+        if (tick) gsap.ticker.remove(tick);
+        lenisRef.current.destroy();
+        lenisRef.current = null;
+      }
     };
   }, []);
 

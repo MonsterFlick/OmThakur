@@ -496,7 +496,7 @@ export function GlyphRing({
     const shouldRun = () => !disposed && activeRef.current && isIntersecting && isTabVisible;
 
     const wakeRender = () => {
-      if (frameId === 0 && shouldRun()) {
+      if (!disposed && frameId === 0) {
         lastT = performance.now();
         frameId = requestAnimationFrame(render);
       }
@@ -523,8 +523,10 @@ export function GlyphRing({
 
     const render = () => {
       frameId = 0;
-      if (!shouldRun() || !atlas) return;
-      frameId = requestAnimationFrame(render);
+      if (disposed || !atlas) return;
+      if (shouldRun()) {
+        frameId = requestAnimationFrame(render);
+      }
 
       const now = performance.now();
       let dt = (now - lastT) / 1000;

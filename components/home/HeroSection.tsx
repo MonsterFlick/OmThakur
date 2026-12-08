@@ -247,7 +247,7 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
           }`}
           style={{ opacity: 0.22, transform: 'scale(0.9)' }}
         >
-          <GlyphRing active={phase !== 'next'} />
+          <GlyphRing active={phase === 'ring'} />
         </div>
 
         {/* Soft Centered Alabaster Vignette during Intro */}

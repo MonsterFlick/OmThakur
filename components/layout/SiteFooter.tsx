@@ -39,7 +39,7 @@ export function SiteFooter() {
 
           {/* Navigation & Resources */}
           <div className="md:col-span-4 space-y-3">
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#8A7FA0] block">
+            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#554B66] block">
               Resources &amp; Discovery
             </span>
             <ul className="space-y-2 text-sm text-[#554B66]">
@@ -74,7 +74,7 @@ export function SiteFooter() {
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               </li>
-              <li className="pt-1 flex flex-wrap gap-3 font-mono text-xs text-[#8A7FA0]">
+              <li className="pt-1 flex flex-wrap gap-3 font-mono text-xs text-[#554B66]">
                 <a href="/llms.txt" className="hover:text-[#7C3AED]">llms.txt</a>
                 <a href="/llms-full.txt" className="hover:text-[#7C3AED]">llms-full.txt</a>
                 <a href="/okf/index.md" className="hover:text-[#7C3AED]">okf/index.md</a>
@@ -86,7 +86,7 @@ export function SiteFooter() {
 
           {/* Social & Direct Contact */}
           <div className="md:col-span-3 space-y-3">
-            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#8A7FA0] block">
+            <span className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#554B66] block">
               Connect
             </span>
             <a
@@ -129,7 +129,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-[#8A7FA0]">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-[#554B66]">
           <p>© {new Date().getFullYear()} Om Thakur. All rights reserved.</p>
           <p>Built with Next.js, GSAP &amp; Lenis · SoWeBuild Design System v2.0</p>
         </div>

@@ -185,6 +185,7 @@ export function SelectedWorkSection({ onInspectProject }: SelectedWorkSectionPro
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={`Source code for ${project.name}`}
                       className="font-mono text-xs font-semibold text-[#554B66] hover:text-[#7C3AED] inline-flex items-center gap-1"
                     >
                       <span>Source</span>
@@ -195,6 +196,7 @@ export function SelectedWorkSection({ onInspectProject }: SelectedWorkSectionPro
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`Live deployment for ${project.name}`}
                     className="font-mono text-xs font-bold text-[#7C3AED] hover:underline inline-flex items-center gap-1"
                   >
                     <span>Live</span>

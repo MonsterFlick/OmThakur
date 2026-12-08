@@ -74,7 +74,7 @@ export function ExperienceSection() {
           </div>
 
           <div className="flex items-center gap-4">
-            <span className="hidden lg:inline-block font-mono text-[11px] uppercase tracking-[0.14em] text-[#8A7FA0]">
+            <span className="hidden lg:inline-block font-mono text-[11px] uppercase tracking-[0.14em] text-[#554B66]">
               Scroll horizontally &rarr;
             </span>
             <Link
@@ -125,7 +125,7 @@ export function ExperienceSection() {
                 </h3>
                 <p className="mt-1 font-serif italic text-xl text-[#554B66]">
                   {job.company} ·{' '}
-                  <span className="not-italic font-mono text-xs text-[#8A7FA0]">{job.location}</span>
+                  <span className="not-italic font-mono text-xs text-[#554B66]">{job.location}</span>
                 </p>
 
                 <ul className="mt-5 space-y-2.5 text-sm sm:text-[15px] text-[#554B66] leading-relaxed">
